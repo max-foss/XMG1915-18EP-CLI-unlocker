@@ -61,14 +61,15 @@ vendor-id-based-vlan      vlan                      vlan-type
 voice-vlan                
 ```
 
-# Notes
+# Usage notes
 - The **enable** password is `1234`, yet enable does nothing as we are already on the highest privilege-level by default
 - Persist changes using `write memory`
 
 # Raw memory address/reproduction
+- No code signing of any kind involved, just LZMA and checksums
 - Work done ad hoc with the help of multiple LLM with multiple levels of refusal
 - TLDR: `0x802ccfd0` needs to return 1. repack losely based on OpenWrt [firmware-utils](https://git.openwrt.org/project/firmware-utils/)
-- I will publish the full script after clean-up in case of any interest (Stars, Issue)
+- I will publish the full script after clean-up in case of any interest (Stars, Issues)
 
 # See also
 - https://openwrt.org/inbox/toh/zyxel/xmg1915-18ep
